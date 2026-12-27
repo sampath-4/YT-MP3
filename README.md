@@ -69,8 +69,7 @@ winget install Gyan.FFmpeg
 
 ### 2. Clone the Repository & Install Python Dependencies
 ```bash
-git clone https://github.com
-cd YOUR_REPO_NAME
+git clone https://github.com/sampath-4/YT-MP3.git
 pip install flask flask-cors yt-dlp
 ```
 
